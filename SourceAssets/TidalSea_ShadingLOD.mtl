@@ -1,0 +1,4 @@
+newmtl NearWater
+Kd 0.1 0.3 0.4
+newmtl FarWater
+Kd 0.1 0.3 0.4

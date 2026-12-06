@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Long",
+    "length": 9600,
+    "rms": 16,
+    "min_wave": 3200,
+    "max_wave": 9000,
+    "rotation": 0,
+    "seed": 603,
+    "decode_scale": 21771.16946243152
+  },
+  {
+    "name": "Short",
+    "length": 2700,
+    "rms": 5,
+    "min_wave": 320,
+    "max_wave": 1400,
+    "rotation": 37,
+    "seed": 1603,
+    "decode_scale": 4580.560876221384
+  }
+]

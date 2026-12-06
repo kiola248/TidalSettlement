@@ -1,0 +1,16 @@
+{
+  "vertices": 67116,
+  "triangles": 133144,
+  "columns": 357,
+  "rows": 188,
+  "near_cell_cm": 40,
+  "far_cell_max_cm": 500,
+  "size_cm": [
+    30000,
+    26000
+  ],
+  "fine_region_cm": [
+    12000,
+    5000
+  ]
+}

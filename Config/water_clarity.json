@@ -1,0 +1,8 @@
+{
+  "WaterClarity": 1.0,
+  "ShallowDepthCm": 250.0,
+  "DeepDepthCm": 850.0,
+  "ShallowAbsorptionScale": 0.22,
+  "ShallowScatteringScale": 0.3,
+  "ShallowSurfaceOpacity": 0.016
+}

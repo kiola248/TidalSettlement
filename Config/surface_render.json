@@ -1,0 +1,13 @@
+{
+  "mode": "shading_lod",
+  "protected_local_rectangle": [
+    -9000,
+    9000,
+    -5500,
+    5500
+  ],
+  "near_material": "MI_TidalSea_Optics",
+  "far_material": "MI_TidalSea_FarLOD",
+  "near_cell_cm": 40,
+  "fallback_full_shading_if_shore_outgrows_region": true
+}

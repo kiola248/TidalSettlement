@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "patched": {
+    "M_TidalSea": 2,
+    "M_TidalSea_FarLOD": 2
+  },
+  "defaults": {
+    "FoamEnabled": 1.0,
+    "FoamPulseSpeed": 1.0,
+    "FoamPulseAmount": 0.45,
+    "FoamBubbleScale": 0.8
+  }
+}

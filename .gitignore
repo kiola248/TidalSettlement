@@ -1,0 +1,9 @@
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/*
+!/Saved/CurlPrototype/
+/Saved/CurlPrototype/*
+!/Saved/CurlPrototype/build.json
+__pycache__/
+*.pyc
