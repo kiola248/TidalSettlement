@@ -38,5 +38,3 @@
 | `Scripts/` | 编辑器生成、材质更新和验证脚本，包含写入 Custom 材质节点的 HLSL |
 | `Config/` | 引擎、输入、布局及水面参数配置 |
 | `SourceAssets/` | 可重新导入的源几何 |
-
-GitHub 的语言栏按可识别的文本代码字节统计，因此主要显示 Python。运行时的蓝图、关卡和材质图存放在 UE 的二进制资产中，嵌在 Python 字符串里的 HLSL 也随 `.py` 文件归类。 [GitHub Linguist 统计说明](https://github.com/github-linguist/linguist/blob/main/docs/how-linguist-works.md)
