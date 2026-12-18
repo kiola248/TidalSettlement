@@ -8,7 +8,7 @@
 
 ## 完整实机演示
 
-[观看或下载《潮汐聚落》完整演示](docs/media/tidal-settlement-demo-zh.mp4)（69.5 秒，内嵌中文字幕）
+[观看或下载《潮汐聚落》完整演示](docs/media/tidal-settlement-demo-zh.mp4)（69.5 秒，UE 试玩窗口连续录屏，内嵌中文字幕）
 
 | 起始时间 | 技术章节 | 画面与说明 |
 | --- | --- | --- |
